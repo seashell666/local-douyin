@@ -1,0 +1,17 @@
+# Gradle / IDE
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# 交付二进制走 GitHub Release，不入库
+*.apk
+
+# 真机截图证据（本地 shots/ 保留，不入库）
+shots/
+
+# OS
+Thumbs.db
+.DS_Store

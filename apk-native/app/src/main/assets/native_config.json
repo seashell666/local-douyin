@@ -1,0 +1,24 @@
+{
+ "version": 2,
+ "accent": "#FE2C55",
+ "tab_font_sp": 18,
+ "act_num_sp": 15,
+ "act_icon_dp": 36,
+ "rail_gap_dp": 28,
+ "splash_ms": 1200,
+ "features": {
+  "comment_page": true,
+  "friends_longpress_add": true,
+  "icon_picker": true,
+  "music_related": true,
+  "profile_likes_collect": true,
+  "edge_swipe_exit": true,
+  "hot_reload": true,
+  "native_vibrate": true
+ },
+ "texts": {
+  "share_title": "分享到",
+  "msg_empty": "消息功能开发中",
+  "friends_hint": "长按首页2秒，输入抖音号添加朋友"
+ }
+}
